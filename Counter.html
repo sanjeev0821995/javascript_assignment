@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <style>
+    body{
+        height: 100vh;
+    margin: 0;
+        background:linear-gradient(135deg, #000000 0%, #C71585 40%, #FF69B4 75%, #000000 100%);
+    }
+</style>
+<body>
+
+<button id="btn">Increment Counter</button>
+<p id>result</p>
+
+<script>
+function createCounter() {
+    let count = 0;
+    return function () {
+        count++;
+        return count;
+    };
+}
+
+const counter = createCounter();
+
+document.getElementById("btn").onclick = function() {
+    document.getElementById("result").innerText = counter();
+};
+</script>
+
+</body>
+</html>

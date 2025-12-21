@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Print Array</title>
+</head>
+<body>
+
+<div id="element"></div>
+
+<script>
+function printArray() {
+    const arr = [1, 2, 3, 4, 5];
+    document.getElementById("element").innerHTML += arr[0]+"<br>"
+    for (let i = 1; i < arr.length; i++) {
+        setTimeout(() => {
+            document.getElementById("element").innerHTML += arr[i] + "<br>";
+        }, (i) * 3000);
+    }
+}
+
+printArray();
+</script>
+
+</body>
+</html>
